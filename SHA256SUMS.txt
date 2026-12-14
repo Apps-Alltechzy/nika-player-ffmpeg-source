@@ -1,0 +1,2 @@
+8fe382bcf215ae03cc18df20c4de6ab840e1af0f3b1f9de002af35949d7b9c52  FILE_INVENTORY.txt
+05dd2094927f09d04f75f960fffcbfbd43f8ee2dacfb88ff3ad7acbcfd5cf3ff  nika-player-1.0-ffmpeg-9.1-lgpl-source-public.zip

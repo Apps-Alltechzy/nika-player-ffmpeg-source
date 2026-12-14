@@ -1,0 +1,82 @@
+================================================================================
+NIKA PLAYER 1.0 — FFMPEG 9.1 LGPL v2.1 CORRESPONDING-SOURCE FILE INVENTORY
+================================================================================
+
+Package Directory : nika-player-1.0-ffmpeg-9.1-lgpl-source-public/
+Target Release    : NIKA Player 1.0 (com.alltechzy.nikaplayer, versionCode 1)
+FFmpeg Version    : 9.1 ("Gauss") — LGPL v2.1-or-later shared libraries
+Included Files    : 30 total (28 payload/documentation/license files listed
+                    below + this FILE_INVENTORY.txt + SHA256SUMS.txt)
+Scope             : Contains FFmpeg 9.1 LGPL v2.1-or-later corresponding source,
+                    build scripts, configuration, generated headers, verification
+                    records, and applicable third-party licenses only.
+                    Proprietary NIKA Player application source code is separate
+                    and is not included in this archive.
+
+--------------------------------------------------------------------------------
+  #       Bytes  Category              Relative Path
+                 SHA-256               Origin
+--------------------------------------------------------------------------------
+  1        6812  Documentation         README.md
+     1b0f5c18e73b3ff4a0a6247cbac7150e032fd0059f23f807831ee515fb9a44d0  [Clean public package README]
+  2        3791  Manifest              SHIPPED_BINARIES_MANIFEST.md
+     4c1eb0be5a68bd6e2e5f67c609e8e895da8105cf77bef133d22df55a41c63800  [Path-aligned from verified E6-A archive (scripts/ path)]
+  3        7172  Verification          SOURCE_VERIFICATION.md
+     02ee8cb1dd657a2a115567807eea1c9559e54ef594d6b6fbd42cb5c74241fdf3  [Verbatim from verified E6-A archive]
+  4        4935  Configuration         config/components_enabled_disabled.txt
+     72822e035465df2632c54a58efe7ff3be87b01e2e7a8e346295ff14b3facbf47  [Verbatim enabled/disabled components & license flags]
+  5        2054  Configuration         config/configure_flags_arm64-v8a.txt
+     7c908db7d8afe1fbcc6b76f6cd22d1928df9a67b5a38dc6a91f61d92fbe57ca1  [Verbatim arm64-v8a configure flags from shipped .so]
+  6        2128  Configuration         config/configure_flags_armeabi-v7a.txt
+     f07b4a0090b804fcc101e5c2313ca3fe1ff5af11262adf471f7f6f9757908db6  [Verbatim armeabi-v7a configure flags from shipped .so]
+  7       25494  Generated Header      config/generated_headers/config_arm64-v8a.h
+     b545d28605731a12c7f1a55fa37fdd4845a9df715901e101a061238779142b47  [Verbatim arm64-v8a config.h]
+  8       25529  Generated Header      config/generated_headers/config_armeabi-v7a.h
+     1e658e2bfd2da49b272101ef619ce515fab442f0605540f343a53c163996d478  [Verbatim armeabi-v7a config.h]
+  9         180  Generated Header      config/generated_headers/libavutil/avconfig.h
+     975611ad5eba15212d9e1d5fca9d4fdf0daec6d2269b2fcab8e29af8667164bc  [Verbatim libavutil/avconfig.h]
+ 10         182  Generated Header      config/generated_headers/libavutil/ffversion.h
+     f5bf921e01ac53e6280ba6af44931025c63ca9fba3a07814deca13bfdcdb6bbb  [Verbatim libavutil/ffversion.h (9.1)]
+ 11        4566  Configuration         config/toolchain_and_compiler_info.txt
+     670c62f4c5c49f0e31d66c74a4448b72749e1ab2e09c376ce9cbcc06f94075ee  [Verbatim Android NDK 27.3.13750724 toolchain & binary metadata]
+ 12         147  Generated Config      config/verified_bsf_list.c
+     c9b17f59c2565250606222c7ac5fd4535d56d12584b09227faa66dbc4ded038b  [Verbatim libavcodec/bsf_list.c]
+ 13         888  Generated Config      config/verified_codec_list.c
+     f52017378d790a2a89c9b268b5972a39a01998da6287fccb79a2bb1a4fab6876  [Verbatim libavcodec/codec_list.c (34 decoders)]
+ 14         105  Generated Config      config/verified_parser_list.c
+     552ddc93134e466e313176c1d393cf65e35be764510b8dfb8d3d1152efefc9eb  [Verbatim libavcodec/parser_list.c (2 parsers)]
+ 15       26517  License               licenses/COPYING.LGPLv2.1.txt
+     246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30  [Verbatim GNU LGPL v2.1 full text (26,517 bytes)]
+ 16         277  Attribution           licenses/FFMPEG_CREDITS.txt
+     28ecc96d495fa5ad48c76739a8f8d2c8980548d7a171585a6eb3f27a9ac8e4a2  [Verbatim FFmpeg 9.1 CREDITS]
+ 17        4352  License               licenses/FFMPEG_LICENSE.md
+     e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8  [Verbatim FFmpeg 9.1 LICENSE.md]
+ 18       16703  License               licenses/LLVM_LIBCXX_LICENSE.txt
+     539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b  [Verbatim NDK LLVM libc++ license (Apache-2.0 WITH LLVM-exception)]
+ 19        5564  Notices               licenses/THIRD_PARTY_NOTICES.md
+     219e65e44fdf5de7480d1f6a73beba88479c6b3cd263f30d9ca0c4357de18fb0  [Verbatim FFmpeg module notices & required IJG attribution]
+ 20        1845  Patch Ledger          patches/README.md
+     0ff94219b4a96cd21b26bb3e75ce1c62a41d2ea6be829ff328725dc491303b04  [Verbatim patch ledger confirming 0 local patches]
+ 21        4203  Build Instructions    scripts/BUILD_INSTRUCTIONS.md
+     aa678d8a718cc09aa9879b6f3a5c700bb0721a65587b774c1878c4fea0a8fb95  [Path-aligned from verified E6-A archive (scripts/ path)]
+ 22        1751  Build Context         scripts/CMakeLists.txt
+     016602f1d77fdef5758201839eebb6c20c9daaa763a861d0829dc5799e075514  [Verbatim dynamic-linking CMakeLists.txt (zero proprietary code)]
+ 23        9278  Build Script          scripts/build_ffmpeg_android.sh
+     e56e6f008715cac47f9411155a4dee71f317329ae68aa407576a54434580f29a  [Verbatim Stage 2B FFmpeg Android build script]
+ 24        1324  Build Context         scripts/module_build.gradle.kts
+     6cf0a9fd8ceef2d2ef13d2e41f5215271e65d0c773767ca1385da7d23b3e251c  [Verbatim module Gradle config (zero signing/app code)]
+ 25         255  Upstream Checksums    source/SHA256SUMS.txt
+     edfde9420286827937af667e61ea22d13119cba7f2a99e2b8befecd7b5a064dc  [Verbatim upstream source SHA-256 manifest]
+ 26    12557532  Upstream Source       source/ffmpeg-9.1.tar.xz
+     1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433  [Verbatim official FFmpeg 9.1 release tarball]
+ 27         520  Upstream Signature    source/ffmpeg-9.1.tar.xz.asc
+     8c0bf6017492434e11766c6cc841b30e4a6b31e896eaf813de0acd05757fd50e  [Verbatim official FFmpeg 9.1 OpenPGP signature]
+ 28        1709  Upstream Signing Key  source/ffmpeg-devel.asc
+     397b3becedcd5a98769967ff1ff8501ddc89f8368b8f766e4701377d7dbaabe5  [Verbatim official FFmpeg release signing public key]
+--------------------------------------------------------------------------------
+Content Files Total: 28 files, 12,715,813 bytes
+
+Additional Package Manifest Files Included at Package Root:
+ 29  FILE_INVENTORY.txt  (this inventory file; hashed in SHA256SUMS.txt)
+ 30  SHA256SUMS.txt      (verifies all 29 files above via sha256sum -c)
+================================================================================
